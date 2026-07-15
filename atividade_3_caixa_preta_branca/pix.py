@@ -19,5 +19,5 @@ def transferir_pix(saldo_conta, valor_transferencia):
 print("Teste Caminho 1:", transferir_pix(saldo_conta=100, valor_transferencia=0))
 
 # Escreva os seus próximos testes aqui:
-# print(...)
-# print(...)
+print("Teste Caminho 2:", transferir_pix(saldo_conta=100, valor_transferencia=150))
+print("Teste Caminho 3:", transferir_pix(saldo_conta=100, valor_transferencia=50))

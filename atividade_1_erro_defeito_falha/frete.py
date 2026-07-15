@@ -1,6 +1,7 @@
 def calcular_frete(valor_compra):
     # REGRA DE NEGÓCIO: Frete grátis para compras de R$ 100,00 ou mais.
-    if valor_compra > 100: 
+    # Aqui está o erro (if valor_compra > 100), o ideal seria >= 100
+    if valor_compra >= 100: 
         return "Frete Grátis"
     else:
         return "Frete: R$ 20,00"
